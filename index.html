@@ -31,7 +31,7 @@
       font-size: clamp(0.78rem, 1.3vw, 1rem);
       letter-spacing: 0.45em;
       text-transform: uppercase;
-      font-style: italic;
+      font-style: normal;
       font-weight: 400;
       color: #4A1E08;
       margin-bottom: 44px;
@@ -94,7 +94,7 @@
       font-size: clamp(0.95rem, 2vw, 1.55rem);
       letter-spacing: 0.38em;
       text-transform: uppercase;
-      font-style: italic;
+      font-style: normal;
       color: #2C1810;
       transition: color 0.25s, letter-spacing 0.25s;
     }
@@ -114,7 +114,7 @@
       font-size: clamp(0.7rem, 1.1vw, 0.92rem);
       letter-spacing: 0.3em;
       text-transform: uppercase;
-      font-style: italic;
+      font-style: normal;
       color: #7A5840;
       transition: color 0.2s;
     }
@@ -144,7 +144,7 @@
     .hero-title {
       font-size: clamp(1.5rem, 3.8vw, 3.6rem);
       letter-spacing: 0.15em;
-      font-style: italic;
+      font-style: normal;
       font-weight: 400;
       color: #2C1810;
       line-height: 1.15;
@@ -175,7 +175,7 @@
       font-size: 0.68rem;
       letter-spacing: 0.35em;
       text-transform: uppercase;
-      font-style: italic;
+      font-style: normal;
       color: #7A5840;
       border-bottom: 1px solid transparent;
       padding-bottom: 2px;
@@ -224,7 +224,7 @@
       font-size: 0.64rem;
       letter-spacing: 0.32em;
       text-transform: uppercase;
-      font-style: italic;
+      font-style: normal;
       color: #7A5840;
       transition: color 0.2s, background 0.15s;
     }
@@ -270,16 +270,16 @@
     /* ── About ──────────────────────────────────────────────────── */
     #about { background-color: #EDEAE0; padding: clamp(60px, 8vw, 100px) clamp(32px, 8vw, 90px) clamp(70px, 9vw, 110px); }
     #about .section-heading { text-align: center; font-size: clamp(1.1rem, 2.2vw, 1.8rem); }
-    .about-body { display: flex; align-items: center; gap: clamp(30px, 5vw, 70px); }
-    .about-text { flex: 1; min-width: 0; }
+    .about-body { display: flex; align-items: center; justify-content: space-between; }
+    .about-text { flex: 0 1 58%; min-width: 0; }
     .about-text p {
-      font-size: clamp(0.88rem, 1.5vw, 1.05rem);
+      font-size: clamp(0.82rem, 1.3vw, 0.95rem);
       color: #2C1810; line-height: 2.1; margin-bottom: 22px;
     }
     .about-text p:last-child { margin-bottom: 0; }
     .about-photo {
-      flex: 0 0 clamp(200px, 28vw, 330px);
-      height: clamp(290px, 38vw, 480px);
+      flex: 0 0 clamp(160px, 22vw, 270px);
+      height: clamp(230px, 31vw, 400px);
       object-fit: cover; object-position: top center;
     }
 
@@ -331,7 +331,7 @@
     }
     .schedule-col h3 {
       font-size: 0.76rem; letter-spacing: 0.42em;
-      text-transform: uppercase; font-style: italic; font-weight: 400;
+      text-transform: uppercase; font-style: normal; font-weight: 400;
       color: #F2DCC8; margin-bottom: 26px;
       padding-bottom: 14px;
       border-bottom: 1px solid rgba(242,220,200,0.26);
@@ -366,7 +366,7 @@
     .practice-card h3 {
       font-size: clamp(0.85rem, 1.5vw, 1.1rem);
       letter-spacing: 0.38em; text-transform: uppercase;
-      font-style: italic; font-weight: 400;
+      font-style: normal; font-weight: 400;
       color: #F2DCC8; margin-bottom: 24px;
     }
     .practice-card p {
@@ -396,7 +396,7 @@
     .coming-soon-content { position: relative; z-index: 1; }
     .coming-soon-section h2 {
       font-size: clamp(1.1rem, 2.2vw, 1.8rem);
-      letter-spacing: 0.4em; font-style: italic; font-weight: 400;
+      letter-spacing: 0.4em; font-style: normal; font-weight: 400;
       color: #F2DCC8; text-transform: uppercase; margin-bottom: 20px;
     }
     .soon-label {
@@ -427,7 +427,7 @@
     }
     .footer-brand {
       font-size: clamp(1.1rem, 2.5vw, 1.9rem);
-      letter-spacing: 0.2em; font-style: italic; font-weight: 400;
+      letter-spacing: 0.2em; font-style: normal; font-weight: 400;
       color: #2C1810;
     }
     .footer-nav {
@@ -457,7 +457,7 @@
     ═══════════════════════════════════════════════════════════════ */
     @media (max-width: 900px) {
       #about { padding: 80px 32px; }
-      .about-body { flex-direction: column; gap: 40px; }
+      .about-body { flex-direction: column; justify-content: flex-start; gap: 40px; }
       .about-photo { flex: unset; width: 100%; max-width: 400px; height: auto; object-fit: contain; margin: 0 auto; }
       #schedule, .practice-header { padding-left: 32px; padding-right: 32px; }
       .schedule-grid { grid-template-columns: repeat(2, 1fr); }
@@ -548,7 +548,7 @@
           <p>Yoga has been a source of grounding for Tuula since her teenage years, evolving into an essential practice that has supported her through all stages of life. Inspired by its capacity to shift and steady the mind, she undertook her first teacher training in Nepal in 2018, and has since deepened her practice through continued learning, including 4Beat training.</p>
           <p>Tuula's classes cultivate a deep awareness of body and mind, guided by the breath as an anchor to the present moment. Drawing from vinyasa, ashtanga, and 4Beat, her teaching offers a dynamic, flowing practice interwoven with moments of stillness and restoration, leaving you both calm and revitalised.</p>
         </div>
-        <img src="Headshot_1.JPG" alt="Tuula" class="about-photo">
+        <img src="05_.png" alt="Tuula" class="about-photo">
       </div>
     </section>
 
@@ -575,7 +575,7 @@
             <div class="schedule-col">
               <h3>Monday</h3>
               <div class="class-slot">
-                <div class="time">7:00 – 8:00 AM</div>
+                <div class="time">7:15 – 8:15 AM</div>
                 <div class="venue"><a href="https://www.mayastudios.co.uk/" target="_blank" rel="noopener">Alongside Six</a>, Angel</div>
               </div>
             </div>
@@ -590,14 +590,14 @@
             <div class="schedule-col">
               <h3>Thursday</h3>
               <div class="class-slot">
-                <div class="time">7:45 – 8:45 AM</div>
+                <div class="time">6:40 – 7:40 AM</div>
                 <div class="venue"><a href="https://www.mayastudios.co.uk/" target="_blank" rel="noopener">Alongside Six</a>, Angel</div>
               </div>
             </div>
             <div class="schedule-col">
               <h3>Friday</h3>
               <div class="class-slot">
-                <div class="time">12:00 – 1:00 PM</div>
+                <div class="time">12:30 – 1:30 PM</div>
                 <div class="venue"><a href="https://www.mayastudios.co.uk/" target="_blank" rel="noopener">Alongside Six</a>, Angel</div>
               </div>
             </div>
